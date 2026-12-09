@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Top 10 Musique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Top 10 Musique</h1>
+
+    <!-- Le tableau est rempli par client.js -->
+    <section>
+      <!-- select : rempli par client.js depuis GET /api/providers (rien en dur ici) -->
+      <select id="provider"></select>
+      <button id="btn-top10">Charger le Top 10</button>
+      <p id="top10-status"></p>
+      <table id="top10" hidden>
+        <thead>
+          <tr><th>#</th><th>Image</th><th>Titre</th><th>Artiste</th><th>Prix</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- defer : le script s'exécute après le chargement du HTML -->
+  <script src="client.js" defer></script>
+</body>
+</html>

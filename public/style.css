@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f5f5f7; color: #1d1d1f; }
+main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+section { background: #fff; border-radius: 12px; padding: 1.25rem; margin-bottom: 1.5rem; }
+input, button { font: inherit; padding: .5rem .9rem; border-radius: 8px; border: 1px solid #ccc; }
+button { background: #0071e3; color: #fff; border: none; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { padding: .5rem; border-bottom: 1px solid #eee; text-align: left; vertical-align: middle; }
+td img { width: 100px; height: 100px; border-radius: 8px; object-fit: cover; }

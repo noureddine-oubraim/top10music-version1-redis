@@ -1,0 +1,18 @@
+{
+  "//": [
+    "Le JSON n'accepte pas les commentaires : la clé '//' est ignorée par npm et sert de commentaire.",
+    "name / version : nom et version du projet.",
+    "main : fichier principal de l'application (server.js).",
+    "scripts.start : commande lancée par 'npm start' (utilisée par le CMD du Dockerfile) -> node server.js.",
+    "dependencies : modules installés par 'npm install' ; express = framework web, ^4.21.2 = toute version 4.x >= 4.21.2."
+  ],
+  "name": "myapp",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

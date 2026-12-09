@@ -1,0 +1,8 @@
+git config --global user.name "TonNom"        # une seule fois : ton nom dans les commits
+git config --global user.email "ton@email"    # une seule fois : ton email GitHub
+git init                                      # transforme le dossier en dépôt Git
+git add .                                     # prépare tous les fichiers (sauf ceux du .gitignore)
+git commit -m "Top 10 musique : version faiblement couplée"  # enregistre une version
+git branch -M main                            # nomme la branche principale "main"
+git remote add origin https://github.com/TON_USER/TON_REPO.git  # relie au dépôt GitHub
+git push -u origin main                       # envoie le code ; -u retient la destination

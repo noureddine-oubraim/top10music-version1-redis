@@ -1,0 +1,12 @@
+# .dockerignore : fichiers/dossiers à NE PAS copier dans l'image lors de "COPY . ."
+# (même principe que .gitignore)
+
+# node_modules : dépendances locales -> réinstallées dans l'image par "npm install"
+# (évite de copier un dossier lourd et des binaires incompatibles avec Alpine)
+node_modules
+
+# npm-debug.log : fichier de log d'erreurs npm, inutile dans l'image
+npm-debug.log
+
+# .env : contient les secrets Spotify -> ne doit JAMAIS être copié dans l'image
+.env
