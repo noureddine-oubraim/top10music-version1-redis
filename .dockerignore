@@ -10,3 +10,6 @@ npm-debug.log
 
 # .env : contient les secrets Spotify -> ne doit JAMAIS être copié dans l'image
 .env
+
+# diagrammes : PDF de documentation, inutiles pour faire tourner l'app
+diagrammes
